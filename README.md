@@ -1,4 +1,4 @@
-# trychannel3-com
+# Channel3
 
 <!-- API-EVANGELIST-PROVENANCE:BEGIN -->
 > ### About this repository
@@ -64,5 +64,169 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-trychannel3-com is a company surfaced via the API Evangelist harvest backlog (source: mcp-registry) and added to the network as a stub for full-pipeline profiling.
-- https://trychannel3.com/
+Channel3 builds the infrastructure that makes AI shopping possible, turning fragmented product data into a unified searchable catalog for AI agents. It aggregates product information from thousands of brands, enriches it, and provides a single API for developers, brands, and enterprises to integrate AI-driven product search, recommendation, and commerce capabilities.
+
+**Areas:** AI · Shopping · API · ProductData · Platform
+
+## Channel3 on APIs.io
+
+Everything profiled for Channel3 is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/trychannel3-com/](https://apis.io/providers/trychannel3-com/)** — or go straight to one of the APIs or properties below.
+
+### APIs (22)
+
+- [Channel3 Brands API](https://apis.io/apis/trychannel3-com/trychannel3-com-brands-api/) — The Brands API from Channel3 — 3 operation(s) for brands.
+- [Channel3 Browse API](https://apis.io/apis/trychannel3-com/trychannel3-com-browse-api/) — The Browse API from Channel3 — 1 operation(s) for browse.
+- [Channel3 Categories API](https://apis.io/apis/trychannel3-com/trychannel3-com-categories-api/) — The Categories API from Channel3 — 3 operation(s) for categories.
+- [Channel3 Channel3 API](https://apis.io/apis/trychannel3-com/trychannel3-com-channel3-api-api/) — The channel3-api API from Channel3 — 2 operation(s) for channel3-api.
+- [Channel3 Collections API](https://apis.io/apis/trychannel3-com/trychannel3-com-collections-api/) — The collections API from Channel3 — 2 operation(s) for collections.
+- [Channel3 Conversations API](https://apis.io/apis/trychannel3-com/trychannel3-com-conversations-api/) — The Conversations API from Channel3 — 4 operation(s) for conversations.
+- [Channel3 Experimental API](https://apis.io/apis/trychannel3-com/trychannel3-com-experimental-api/) — The Experimental API from Channel3 — 2 operation(s) for experimental.
+- [Channel3 Fast API](https://apis.io/apis/trychannel3-com/trychannel3-com-fastapi-api/) — The FastAPI API from Channel3 — 1 operation(s) for fastapi.
+- [Channel3 Image Search API](https://apis.io/apis/trychannel3-com/trychannel3-com-image-search-api/) — The Image Search API from Channel3 — 1 operation(s) for image search.
+- [Channel3 Lookup API](https://apis.io/apis/trychannel3-com/trychannel3-com-lookup-api/) — The Lookup API from Channel3 — 1 operation(s) for lookup.
+- [Channel3 Monetize API](https://apis.io/apis/trychannel3-com/trychannel3-com-monetize-api/) — The Monetize API from Channel3 — 1 operation(s) for monetize.
+- [Channel3 Price Tracking API](https://apis.io/apis/trychannel3-com/trychannel3-com-price-tracking-api/) — The price-tracking API from Channel3 — 4 operation(s) for price-tracking.
+- [Channel3 Product Reviews API](https://apis.io/apis/trychannel3-com/trychannel3-com-product-reviews-api/) — The product-reviews API from Channel3 — 1 operation(s) for product-reviews.
+- [Channel3 Product Subscriptions API](https://apis.io/apis/trychannel3-com/trychannel3-com-product-subscriptions-api/) — The product-subscriptions API from Channel3 — 2 operation(s) for product-subscriptions.
+- [Channel3 Products API](https://apis.io/apis/trychannel3-com/trychannel3-com-products-api/) — The Products API from Channel3 — 1 operation(s) for products.
+- [Channel3 Reporting API](https://apis.io/apis/trychannel3-com/trychannel3-com-reporting-api/) — The Reporting API from Channel3 — 4 operation(s) for reporting.
+- [Channel3 Search API](https://apis.io/apis/trychannel3-com/trychannel3-com-search-api/) — The Search API from Channel3 — 1 operation(s) for search.
+- [Channel3 Similar API](https://apis.io/apis/trychannel3-com/trychannel3-com-similar-api/) — The Similar API from Channel3 — 1 operation(s) for similar.
+- [Channel3 Stripe Projects API](https://apis.io/apis/trychannel3-com/trychannel3-com-stripe-projects-api/) — The stripe-projects API from Channel3 — 9 operation(s) for stripe-projects.
+- [Channel3 Ucp Profile API](https://apis.io/apis/trychannel3-com/trychannel3-com-ucp-profile-api/) — The ucp-profile API from Channel3 — 1 operation(s) for ucp-profile.
+- [Channel3 Ucp Well Known API](https://apis.io/apis/trychannel3-com/trychannel3-com-ucp-well-known-api/) — The ucp-well-known API from Channel3 — 2 operation(s) for ucp-well-known.
+- [Channel3 Websites API](https://apis.io/apis/trychannel3-com/trychannel3-com-websites-api/) — The Websites API from Channel3 — 3 operation(s) for websites.
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### AsyncAPI (1)
+
+Event-driven and webhook contracts.
+
+- [Trychannel3 Com Webhooks](https://apis.io/asyncapis/trychannel3-com/trychannel3-com-webhooks/)
+
+#### Agentic access (1)
+
+Which operations an agent can call, which act, and which need a human in the loop.
+
+- [Channel3 Agentic Access](https://apis.io/agentic-access/trychannel3-com/trychannel3-com-agentic-access/)
+
+#### JSON Schema (6)
+
+The data models the API reads and writes.
+
+- [Category](https://apis.io/schemas/trychannel3-com/trychannel3-com-category/)
+- [CreateProductSubscriptionRequest](https://apis.io/schemas/trychannel3-com/trychannel3-com-create-product-subscription-request/)
+- [ImageSearchRequest](https://apis.io/schemas/trychannel3-com/trychannel3-com-image-search-request/)
+- [Product](https://apis.io/schemas/trychannel3-com/trychannel3-com-product/)
+- [ProductSubscriptionResponse](https://apis.io/schemas/trychannel3-com/trychannel3-com-product-subscription-response/)
+- [SearchRequest](https://apis.io/schemas/trychannel3-com/trychannel3-com-search-request/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Trychannel3 Com Context](https://apis.io/jsonld/trychannel3-com/trychannel3-com-context/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [Channel3 API Rules](https://apis.io/rules/trychannel3-com/trychannel3-com-rules/)
+
+#### Security (3)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [Channel3 Authentication](https://apis.io/security/trychannel3-com/trychannel3-com-authentication/)
+- [Channel3 Domain Security](https://apis.io/security/trychannel3-com/trychannel3-com-domain-security/)
+- [Channel3 Vulnerability Disclosure](https://apis.io/security/trychannel3-com/trychannel3-com-vulnerability-disclosure/)
+
+#### Plans and pricing (1)
+
+Published plans, tiers and prices.
+
+- [Channel3 Plans Pricing](https://apis.io/plans/trychannel3-com/trychannel3-com-plans-pricing/)
+
+#### Rate limits (1)
+
+Published request limits.
+
+- [Channel3 Rate Limits](https://apis.io/rate-limits/trychannel3-com/trychannel3-com-rate-limits/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
+
+- [Website](https://channel3.ai/)
+- [Documentation](https://docs.trychannel3.com/)
+- [Getting started](https://channel3.ai/docs/guides/webhooks/setup)
+- [API reference](https://channel3.ai/llms.txt)
+- [Pricing](https://channel3.ai/docs/pricing)
+- [Support](https://channel3.ai/support/bigcommerce)
+- [Changelog](https://channel3.ai/docs/changelog/announcements/update-7-component-library)
+- [Blog](https://channel3.ai/blog)
+- [Security](https://trychannel3.com/privacy)
+- [Trust centre](https://trust.trychannel3.com/)
+- [Terms of service](https://channel3.ai/terms)
+- [Privacy policy](https://channel3.ai/privacy)
+- [GitHub](https://github.com/channel3-ai)
+- [Status](https://status.trychannel3.com/)
+
+## API Evangelist rating
+
+**Kin Score 78.5** — exemplar · rubric 0.27.0 · scored 2026-11-27
+
+| Facet | Score |
+|---|---|
+| Discoverability | 67.9 |
+| Contract quality | 69.4 |
+| Contract governance | 79.1 |
+| Operational transparency | 91.6 |
+| Developer ergonomics | 70.7 |
+| Access clarity | 81.1 |
+
+**Agent readiness 66.1** — agent-native
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | yes |
+| Agentic Access | unknown |
+| Reversibility Documented | — |
+| MCP Server | documented (partial credit) |
+| Auth Clarity | bearer (partial credit) |
+| Idempotency | verified |
+| Error Semantics | verified |
+| OpenAPI Examples | verified |
+| Rate Limit Signal | documented (partial credit) |
+| Event Surface Described | unknown |
+| Agent Skills | unknown |
+| Well Known Catalog | yes |
+| Consent Identity | — |
+| Agent Card | conformant |
+| Dry Run Mode | — |
+| Delegated Identity | — |
+| Protected Resource Metadata | — |
+| Dynamic Client Registration | — |
+| Agentic Commerce | self |
+| Pagination Ratio | paginated |
+| Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+
+**Regulatory alignment 32.7** — Horizontal (data, software, accessibility, platform)
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/trychannel3-com/](https://apis.io/providers/trychannel3-com/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for Channel3: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/trychannel3-com/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
